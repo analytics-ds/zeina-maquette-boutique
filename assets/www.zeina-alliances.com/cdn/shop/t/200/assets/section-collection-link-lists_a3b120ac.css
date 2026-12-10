@@ -1,0 +1,15 @@
+.collection-link-list--border {
+  border-top: solid 0.1rem rgb(var(--color-border));
+}
+
+.collection-link-list + .collection-link-list {
+  margin-top: 4rem;
+}
+
+.collection-link-list__list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 4rem;
+}
